@@ -437,6 +437,8 @@ footer.site-footer { border-top: 1px solid var(--border); padding: 3rem 1.5rem; 
   .hero-grid, .about-pillars-grid, .skills-category-grid, .project-details-grid, .contact-channels-grid, .safebi-views-grid { grid-template-columns: 1fr; }
   .process-steps-grid-4 { grid-template-columns: repeat(2, 1fr); }
   .hero-content { text-align: center; align-items: center; }
+  .hero-visual-wrapper { justify-content: center; }
+   
 
   /* Correção de visibilidade garantida no mobile */
   .reveal-on-scroll {
